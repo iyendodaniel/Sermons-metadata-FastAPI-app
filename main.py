@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.encoders import jsonable_encoder
 from fastapi.responses import JSONResponse
 from database import get_connection
 from pydantic import BaseModel
@@ -46,7 +47,7 @@ def get_users():
     cur.close()
     conn.close()
 
-    return JSONResponse(content=sermons, media_type="application/json", indent=4)
+    return JSONResponse(content=jsonable_encoder(sermons))
 
 
 
@@ -110,7 +111,7 @@ def get_sermon(id: int):
     "created_at": row[10]
     }
 
-    return JSONResponse(content=sermon, media_type="application/json", indent=4)
+    return JSONResponse(content=jsonable_encoder(sermon))
 
 
 
