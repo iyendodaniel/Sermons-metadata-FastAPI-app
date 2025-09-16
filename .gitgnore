@@ -1,0 +1,33 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
+
+# Ignore database files if you had SQLite
+# (but keep database.py, because it has your connection code)
+# *.db
+# database.db
+
+# Ignore uploads / media (if you ever add them)
+uploads/
+media/
